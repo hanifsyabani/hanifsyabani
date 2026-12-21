@@ -1,77 +1,9 @@
-<div align="center">
+<!-- Edit profile/data/profile.json. See profile/README.md for instructions. -->
 
-# 👋 Hi, I'm Muhammad Hanif Sya'bani
+<div align="center"><a href="https://www.muhanifs.my.id/"><img src="profile/dist/cards/hero.svg" width="100%" alt="Muhammad Hanif Sya'bani · Full Stack &amp; Machine Learning · I build web apps in TypeScript and train machine learning models in Python. · Palembang, Indonesia"></a></div>
 
-</div>
+<div align="center"><a href="https://github.com/hanifsyabani"><img src="profile/dist/cards/stats.svg" width="50%" alt="GitHub stats: 1,900 contributions all time"></a><a href="https://github.com/hanifsyabani"><img src="profile/dist/cards/activity.svg" width="50%" alt="29-day longest streak, 277 active days in the last 365 days"></a><a href="https://github.com/hanifsyabani?tab=repositories"><img src="profile/dist/cards/languages.svg" width="100%" alt="TypeScript 67%, Go 22%, Svelte 7%, Python 3%, Jupyter Notebook 1%"></a><a href="https://github.com/hanifsyabani/betandang"><img src="profile/dist/cards/now.svg" width="50%" alt="Working on · Full stack web development. Learning · Advanced AI and machine learning techniques. Latest push · betandang"></a><a href="https://github.com/hanifsyabani"><img src="profile/dist/cards/history.svg" width="50%" alt="Contributions per year since 2023"></a></div>
 
----
+<div align="center"><a href="https://linkedin.com/in/muhammad-hanif-sya-bani/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/experience-dark.svg"><img src="profile/dist/cards/experience-light.svg" width="100%" alt="Experience. Web Developer · Artificial Intelligence-Medical Center of Excellence (AIMed CoE) · Oct 2025 – Jul 2026. Frontend Developer Intern · PT Pertamina Hulu Rokan Zona 4 · Dec 2024 – Jan 2025. Frontend Development Member · Google Developer Students Club (GDSC) · Palembang · Nov 2023 – Aug 2024"></picture></a><a href="https://linkedin.com/in/muhammad-hanif-sya-bani/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/education-dark.svg"><img src="profile/dist/cards/education-light.svg" width="100%" alt="Education. Universitas Sriwijaya · Bachelor of Computer System · GPA 3.71/4.00 · Aug 2022 – Jul 2026"></picture></a><a href="https://www.muhanifs.my.id/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/h-projects-dark.svg"><img src="profile/dist/cards/h-projects-light.svg" width="100%" alt="Featured projects"></picture></a><a href="https://github.com/hanifsyabani/fiber-attenuation-calculator"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/project-0-dark.svg"><img src="profile/dist/cards/project-0-light.svg" width="33.33%" alt="Fiber Optic Calculator · A web app that calculates signal loss in fiber optic cables on mobile and desktop. · Next.js, TypeScript"></picture></a><a href="https://github.com/HidroQu/Machine-Learning"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/project-1-dark.svg"><img src="profile/dist/cards/project-1-light.svg" width="33.33%" alt="HidroQu · A model that detects nutrient deficiencies in hydroponic crops from leaf photos. · TensorFlow, MobileNetV2"></picture></a><a href="https://github.com/hanifsyabani/IFFEST"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/project-2-dark.svg"><img src="profile/dist/cards/project-2-light.svg" width="33.33%" alt="Cosmic Wonder · This site placed third in the Web Design Code Competition at IFFEST 2024. · React, Vite, Tailwind CSS"></picture></a><a href="https://github.com/hanifsyabani?tab=repositories&amp;sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/h-shipped-dark.svg"><img src="profile/dist/cards/h-shipped-light.svg" width="100%" alt="Recent repositories"></picture></a><a href="https://github.com/hanifsyabani/betandang"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/repo-0-dark.svg"><img src="profile/dist/cards/repo-0-light.svg" width="33.33%" alt="betandang · Svelte · 2026-12-14"></picture></a><a href="https://github.com/hanifsyabani/desa-cantik-pipeline-data"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/repo-1-dark.svg"><img src="profile/dist/cards/repo-1-light.svg" width="33.33%" alt="desa-cantik-pipeline-data · Jupyter Notebook · 2026-10-20"></picture></a><a href="https://github.com/hanifsyabani/split-and-rename-psls"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/repo-2-dark.svg"><img src="profile/dist/cards/repo-2-light.svg" width="33.33%" alt="split-and-rename-psls · Python · 2026-09-17"></picture></a><a href="https://github.com/hanifsyabani/mbm-guideline"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/repo-3-dark.svg"><img src="profile/dist/cards/repo-3-light.svg" width="33.33%" alt="mbm-guideline · TypeScript · 2026-09-11"></picture></a><a href="https://github.com/hanifsyabani/portofolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/repo-4-dark.svg"><img src="profile/dist/cards/repo-4-light.svg" width="33.33%" alt="portofolio · TypeScript · 2026-07-30"></picture></a><a href="https://github.com/hanifsyabani/api-karang-waru"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/repo-5-dark.svg"><img src="profile/dist/cards/repo-5-light.svg" width="33.33%" alt="api-karang-waru · Go · 2026-03-01"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/stack-dark.svg"><img src="profile/dist/cards/stack-light.svg" width="100%" alt="Languages · TypeScript, Python. Frontend · React, Next.js, Tailwind CSS. Machine learning · TensorFlow, scikit-learn, Keras"></picture></div>
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-
-### 🚀 About Me
-
-- 🔭 Currently working on **Full Stack & ML Projects**
-- 🌱 Learning **Advanced AI/ML techniques**
-- 💡 Passionate about creating **impactful solutions**
-
-<br clear="right"/>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/mhanifs_)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-hanif-sya-bani/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-
-</div>
-
----
-
-## 💻 Tech Stack
-
-<div align="center">
-
-### Languages
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-
-### Frontend Development
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### AI/ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hanifsyabani&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=hanifsyabani&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanifsyabani&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Top Languages" />
-
-</div>
-
----
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hanifsyabani&theme=tokyo-night&hide_border=true&custom_title=Contribution%20Graph)](https://github.com/hanifsyabani)
-
-</div>
+<div align="center"><a href="mailto:mh070940@gmail.com"><img src="profile/dist/cards/footer.svg" width="100%" alt="Let's connect"></a><a href="https://linkedin.com/in/muhammad-hanif-sya-bani/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/social-0-dark.svg"><img src="profile/dist/cards/social-0-light.svg" width="33.33%" alt="LinkedIn"></picture></a><a href="https://instagram.com/mhanifs_"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/social-1-dark.svg"><img src="profile/dist/cards/social-1-light.svg" width="33.33%" alt="Instagram"></picture></a><a href="mailto:mh070940@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/social-2-dark.svg"><img src="profile/dist/cards/social-2-light.svg" width="33.33%" alt="Email"></picture></a><a href="https://www.muhanifs.my.id/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/social-3-dark.svg"><img src="profile/dist/cards/social-3-light.svg" width="50%" alt="Portfolio"></picture></a><a href="assets/CV-Hanif.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/social-4-dark.svg"><img src="profile/dist/cards/social-4-light.svg" width="50%" alt="View CV"></picture></a></div>

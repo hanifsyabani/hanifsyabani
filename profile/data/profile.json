@@ -1,0 +1,103 @@
+{
+  "name": "Muhammad Hanif Sya'bani",
+  "handle": "hanifsyabani",
+  "headline": "Full Stack & Machine Learning",
+  "tagline": "I build web apps in TypeScript and train machine learning models in Python.",
+  "now": "Full stack web development",
+  "learning": "Advanced AI and machine learning techniques",
+  "location": "Palembang, Indonesia",
+  "availability": "",
+  "email": "mh070940@gmail.com",
+  "website": "https://www.muhanifs.my.id/",
+  "cv": "assets/CV-Hanif.pdf",
+  "wakatime": "hanifsyabani",
+  "blog": "",
+  "socials": [
+    {
+      "icon": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/muhammad-hanif-sya-bani/"
+    },
+    {
+      "icon": "instagram",
+      "label": "Instagram",
+      "url": "https://instagram.com/mhanifs_"
+    }
+  ],
+  "stack": {
+    "Languages": ["TypeScript", "Python"],
+    "Frontend": ["React", "Next.js", "Tailwind CSS"],
+    "Machine learning": ["TensorFlow", "scikit-learn", "Keras"]
+  },
+  "experience": [
+    {
+      "role": "Web Developer",
+      "company": "Artificial Intelligence-Medical Center of Excellence (AIMed CoE)",
+      "start": "2025-10",
+      "end": "2026-07",
+      "highlights": [
+        "Built three university information systems for over 500 faculty users.",
+        "Integrated React interfaces with REST APIs and improved data retrieval speed by 30%."
+      ]
+    },
+    {
+      "role": "Frontend Developer Intern",
+      "company": "PT Pertamina Hulu Rokan Zona 4",
+      "start": "2024-12",
+      "end": "2025-01",
+      "highlights": [
+        "Built a fiber optic attenuation calculator in Next.js and TypeScript that cut calculation time by 40%.",
+        "Measured signal loss in fiber optic cables to check compliance with technical specifications."
+      ]
+    },
+    {
+      "role": "Frontend Development Member",
+      "company": "Google Developer Students Club (GDSC) · Palembang",
+      "start": "2023-11",
+      "end": "2024-08",
+      "highlights": [
+        "Built 5+ responsive interfaces in React and Next.js and reduced page load time by 25%.",
+        "Worked with designers and backend developers to deliver frontend features on schedule."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Universitas Sriwijaya",
+      "degree": "Bachelor of Computer System",
+      "year": "Aug 2022 – Jul 2026",
+      "gpa": "3.71/4.00",
+      "highlights": [
+        "Researched multi-object tracking in pediatric cardiac ultrasound videos.",
+        "Developed a computer vision model for HidroQu as part of Bangkit Academy."
+      ]
+    }
+  ],
+  "certifications": [
+    { "name": "", "issuer": "", "year": "" }
+  ],
+  "projects": [
+    {
+      "name": "Fiber Optic Calculator",
+      "description": "A web app that calculates signal loss in fiber optic cables on mobile and desktop.",
+      "stack": ["Next.js", "TypeScript"],
+      "repo": "hanifsyabani/fiber-attenuation-calculator"
+    },
+    {
+      "name": "HidroQu",
+      "description": "A model that detects nutrient deficiencies in hydroponic crops from leaf photos.",
+      "stack": ["TensorFlow", "MobileNetV2"],
+      "repo": "HidroQu/Machine-Learning"
+    },
+    {
+      "name": "Cosmic Wonder",
+      "description": "This site placed third in the Web Design Code Competition at IFFEST 2024.",
+      "stack": ["React", "Vite", "Tailwind CSS"],
+      "repo": "hanifsyabani/IFFEST"
+    }
+  ],
+  "blog_posts": [
+    { "title": "", "url": "", "date": "", "description": "" }
+  ],
+  "recent_repos": { "limit": 6, "exclude": [] }
+}
