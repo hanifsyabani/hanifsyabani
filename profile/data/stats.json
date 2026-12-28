@@ -30,11 +30,6 @@
   "recent": {
     "days": [
       {
-        "date": "2025-12-28",
-        "contributionCount": 2,
-        "weekday": 0
-      },
-      {
         "date": "2025-12-29",
         "contributionCount": 4,
         "weekday": 1
@@ -1853,9 +1848,14 @@
         "date": "2026-12-27",
         "contributionCount": 0,
         "weekday": 0
+      },
+      {
+        "date": "2026-12-28",
+        "contributionCount": 0,
+        "weekday": 1
       }
     ],
-    "contributions": 1091
+    "contributions": 1089
   },
   "languages": [
     {
