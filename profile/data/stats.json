@@ -25,15 +25,14 @@
     {
       "year": 2026,
       "count": 1096
+    },
+    {
+      "year": 2027,
+      "count": 0
     }
   ],
   "recent": {
     "days": [
-      {
-        "date": "2026-01-01",
-        "contributionCount": 2,
-        "weekday": 4
-      },
       {
         "date": "2026-01-02",
         "contributionCount": 0,
@@ -1853,9 +1852,14 @@
         "date": "2026-12-31",
         "contributionCount": 13,
         "weekday": 4
+      },
+      {
+        "date": "2027-01-01",
+        "contributionCount": 0,
+        "weekday": 5
       }
     ],
-    "contributions": 1096
+    "contributions": 1094
   },
   "languages": [
     {
